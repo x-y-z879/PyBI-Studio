@@ -1,0 +1,19 @@
+[theme]
+primaryColor = "#4F46E5"
+backgroundColor = "#F1F5F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1E293B"
+font = "sans serif"
+baseRadius = "large"
+
+[theme.sidebar]
+backgroundColor = "#1E1B4B"
+secondaryBackgroundColor = "#312E81"
+textColor = "#E0E7FF"
+primaryColor = "#A5B4FC"
+
+[server]
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
